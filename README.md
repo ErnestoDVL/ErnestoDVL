@@ -34,22 +34,21 @@ Computer Science student at the Community College of Aurora, Colorado.
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ErnestoDVL/todo-list">To-do list</a></h3>
       <p>A to-do app I designed in Figma and built in vanilla JavaScript, with projects, notes, priorities, due dates, and a custom DOM renderer.</p>
-      <p><code>Figma</code> <code>JavaScript</code> <code>Webpack</code> <code>date-fns</code></p>
+      <p><code>Figma</code> <code>HTML</code> <code>CSS</code>  <code>JavaScript</code> <code>Webpack</code> <code>date-fns</code></p>
       <p><a href="https://ernestodvl.github.io/todo-list/">Live demo</a> · <a href="https://github.com/ErnestoDVL/todo-list">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ErnestoDVL/weather-app">Weather app</a></h3>
       <p>A weather app I designed in Figma and built in vanilla JavaScript. Search any city for current weather and a 7-day forecast.</p>
-      <p><code>Figma</code> <code>JavaScript</code> <code>Webpack</code> <code>REST APIs</code></p>
+      <p><code>Figma</code>  <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Webpack</code> <code>REST APIs</code></p>
       <p><a href="https://ernestodvl.github.io/weather-app/">Live demo</a> · <a href="https://github.com/ErnestoDVL/weather-app">Code</a></p>
     </td>
   </tr>
-  <tr></tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://profinishconstructionllc.com/">ProFinish Construction</a></h3>
       <p>A live website for a drywall company, from my Figma design to code.</p>
-      <p><code>Figma</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+      <p><code>Figma</code> <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Webpack</code></p>      
       <p><a href="https://profinishconstructionllc.com/">Visit site</a></p>
     </td>
     <td width="50%" valign="top">
